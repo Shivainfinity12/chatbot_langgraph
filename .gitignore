@@ -34,3 +34,4 @@ token.json
 *.db-shm
 *.db-wal
 client_secret.json
+client_secret.json
