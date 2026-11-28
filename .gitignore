@@ -33,3 +33,4 @@ token.json
 *.db-journal
 *.db-shm
 *.db-wal
+client_secret.json
