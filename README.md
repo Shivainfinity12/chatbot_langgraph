@@ -1,13 +1,23 @@
 
-# 🤖 Infinity Chatbot — LangGraph AI Agent
+<h1 align="center">🤖 LangGraph Chatbot</h1>
 
-![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-Agentic_AI-1C3C3C)
-![LangChain](https://img.shields.io/badge/LangChain-Framework-121212)
-![Streamlit](https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-LLM_Inference-F55036)
-![SQLite](https://img.shields.io/badge/SQLite-Persistent_Memory-003B57?logo=sqlite)
-![GPT-OSS](https://img.shields.io/badge/GPT--OSS-20B-412991)
+<p align="center">
+  <strong>Agentic AI Chatbot with Persistent Memory, Dynamic Tool Calling & Streaming Responses</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-Agentic_AI-1C3C3C" />
+  <img src="https://img.shields.io/badge/LangChain-Framework-121212" />
+  <img src="https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq-LLM_Inference-F55036" />
+  <img src="https://img.shields.io/badge/SQLite-Persistent_Memory-003B57?logo=sqlite" />
+  <img src="https://img.shields.io/badge/GPT--OSS-20B-412991" />
+</p>
+
+---
+
+
 
 ## 📌 Overview
 
