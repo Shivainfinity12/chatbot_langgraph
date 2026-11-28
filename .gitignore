@@ -11,3 +11,25 @@ wheels/
 .env
 .env.example
 .env.*
+
+# Secrets and Credentials
+client_secret*.json
+credentials*.json
+token.json
+
+# Databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Secrets and Credentials
+client_secret*.json
+credentials*.json
+token.json
+
+# Databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
