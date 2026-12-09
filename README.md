@@ -1,5 +1,5 @@
 
-<h1 align="center">🤖 Apex</h1>
+<h1 align="center">🤖 LangGraph Chatbot</h1>
 
 <p align="center">
   <strong>Agentic AI Chatbot with Persistent Memory, Dynamic Tool Calling & Streaming Responses</strong>
@@ -21,13 +21,13 @@
 
 ## 📌 Overview
 
-Apex is an agentic AI chatbot built using LangGraph,
+LangGraph Chatbot is an agentic AI chatbot built using LangGraph,
 LangChain, Groq, and Streamlit, featuring dynamic tool calling,
 persistent conversational memory, streaming responses, and
 multi-conversation management.
 
 Unlike traditional chatbots that rely solely on an LLM's internal
-knowledge, Apex can dynamically interact with external
+knowledge, LangGraph Chatbot can dynamically interact with external
 tools to search the web, retrieve information from Wikipedia,
 perform mathematical calculations, and fetch stock market data.
 
@@ -144,7 +144,7 @@ and division, including division-by-zero error handling.
 
 ## 🧠 Persistent Memory and Conversation Management
 
-Apex implements thread-based conversational memory
+LangGraph Chatbot implements thread-based conversational memory
 using LangGraph's checkpointing mechanism.
 
 Each conversation is associated with a unique UUID-based
