@@ -1,5 +1,5 @@
 
-<h1 align="center">🤖 LangGraph Chatbot</h1>
+<h1 align="center">🤖 Apex</h1>
 
 <p align="center">
   <strong>Agentic AI Chatbot with Persistent Memory, Dynamic Tool Calling & Streaming Responses</strong>
@@ -21,13 +21,13 @@
 
 ## 📌 Overview
 
-Infinity Chatbot is an agentic AI chatbot built using LangGraph,
+Apex is an agentic AI chatbot built using LangGraph,
 LangChain, Groq, and Streamlit, featuring dynamic tool calling,
 persistent conversational memory, streaming responses, and
 multi-conversation management.
 
 Unlike traditional chatbots that rely solely on an LLM's internal
-knowledge, Infinity Chatbot can dynamically interact with external
+knowledge, Apex can dynamically interact with external
 tools to search the web, retrieve information from Wikipedia,
 perform mathematical calculations, and fetch stock market data.
 
@@ -144,7 +144,7 @@ and division, including division-by-zero error handling.
 
 ## 🧠 Persistent Memory and Conversation Management
 
-Infinity Chatbot implements thread-based conversational memory
+Apex implements thread-based conversational memory
 using LangGraph's checkpointing mechanism.
 
 Each conversation is associated with a unique UUID-based
@@ -347,32 +347,7 @@ the same conversation thread.
 The agent maintains conversation state using a TypedDict
 with LangGraph's `add_messages` reducer.
 
-```python
-class ChatState(TypedDict):
-    messages: Annotated[list[BaseMessage], add_messages]
-```
 
-The graph consists of two primary nodes:
-
-- `chat_node` — Processes messages and determines whether
-  tools are needed.
-- `tools` — Executes tools requested by the language model.
-
-Conditional edges allow the agent to alternate between
-reasoning and tool execution until a final response is generated.
-
-```python
-graph = StateGraph(ChatState)
-
-graph.add_node("chat_node", chat_node)
-graph.add_node("tools", tool_node)
-
-graph.add_edge(START, "chat_node")
-graph.add_conditional_edges("chat_node", tools_condition)
-graph.add_edge("tools", "chat_node")
-
-chatbot = graph.compile(checkpointer=checkpointer)
-```
 
 ## 🎯 Technical Highlights
 

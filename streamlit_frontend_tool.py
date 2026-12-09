@@ -35,7 +35,7 @@ if "chat_threads" not in st.session_state:
 add_thread(st.session_state["thread_id"])
 
 # ============================ Sidebar ============================
-st.sidebar.title("Infinity Chatbot")
+st.sidebar.title("Apex")
 
 if st.sidebar.button("New Chat"):
     reset_chat()
