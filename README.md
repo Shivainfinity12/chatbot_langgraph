@@ -17,7 +17,9 @@
 
 ---
 
-
+<p align="center">
+  <img src="assets/architecture.jpg" alt="LangGraph Chatbot High-Level Architecture" width="100%" />
+</p>
 
 ## 📌 Overview
 
