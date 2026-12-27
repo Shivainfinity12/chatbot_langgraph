@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="assets/langgraph-chatbot-logo.png" alt="LangGraph Chatbot Logo" width="420" />
+</p>
+
 <h1 align="center">🤖 LangGraph Chatbot</h1>
 
 <p align="center">
