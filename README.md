@@ -3,11 +3,15 @@
   <img src="assets/langgraph-chatbot-logo.png" alt="LangGraph Chatbot Logo" width="420" />
 </p>
 
-<h1 align="center">🤖 LangGraph Chatbot</h1>
+<h1 align="center">LangGraph Chatbot</h1>
+
+<br />
 
 <p align="center">
   <strong>Agentic AI Chatbot with Persistent Memory, Dynamic Tool Calling & Streaming Responses</strong>
 </p>
+
+<br />
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white" />
@@ -18,6 +22,8 @@
   <img src="https://img.shields.io/badge/SQLite-Persistent_Memory-003B57?logo=sqlite" />
   <img src="https://img.shields.io/badge/GPT--OSS-20B-412991" />
 </p>
+
+<br />
 
 ---
 
